@@ -17,6 +17,9 @@ Apply setting, and to be sure that boad was connected
    - Apply settings.
 
 
+
+
+
 5. Install packages:
    - install python3 and deps: `apt install python3 python3-pip python3-pil libjpeg-dev zlib1g-dev libfreetype6-dev liblcms2-dev libopenjp2-7 libtiff5 -y`
    - install gcc: `apt install python3-dev gcc-aarch64-linux-gnu unzip -y`
@@ -30,6 +33,7 @@ Apply setting, and to be sure that boad was connected
 8.5 Install mqtt cleint: `pip3 install paho-mqtt`
 9. Show menu via comand: `sudo python3 ./showMenue.py`
 
+`sudo python3 ~/menueOled/showMenue.py`
 
 ## i2c
 Show list of available i2c bus: `ls /dev/i2c*`
