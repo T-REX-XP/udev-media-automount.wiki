@@ -23,6 +23,21 @@ Apply setting, and to be sure that boad was connected
    - install i2ctools: `apt install i2c-tools -y`
    - install luma.oled lib: `sudo -H pip3 install luma.oled`
 
-## Troubleshouting
+
+6. exit from root mode: exit
+7. go to home folder: cd ~
+8. unzip menuOled: unzip menueOled.zip && cd menueOled
+8.5 Install mqtt cleint: 
+pip3 install paho-mqtt
+
+9. Show menu via comand: sudo python3 ./showMenue.py
+
+
+## i2c
+Show list of available i2c bus: `ls /dev/i2c*`
+
+
+
+## Troubleshooting
 - Use the following link to find docs for [lumi.oled](https://luma-oled.readthedocs.io/en/latest/software.html)
 
